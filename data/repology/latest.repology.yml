@@ -79,6 +79,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kubevela
+  visiblename: kubevela
+  version: 1.11.1
+  origversion: null
+  status: outdated
+  summary: Application delivery platform to deploy and operate applications in hybrid, multi-cloud environments
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: kubevela
   visiblename: kubevela

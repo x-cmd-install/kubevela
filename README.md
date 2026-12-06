@@ -14,11 +14,11 @@ x install kubevela
 
 ## Code insight
 
-Total: **534,387** lines of code across **3620** files in the top 5 languages.
+Total: **537,294** lines of code across **3639** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 419,733 | 76,221 | 50,544 | 2127 |
+| Go | 422,640 | 76,821 | 50,890 | 2146 |
 | Yaml | 101,183 | 1,804 | 1,248 | 1302 |
 | Json | 8,561 | 0 | 1 | 146 |
 | Sh | 2,533 | 501 | 329 | 36 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.12.0-alpha.4` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 42
 
 ## Popularity
 
-- **Stars**: 7,933 · **Forks**: 1,090 · **Open issues**: 2,306 · **Contributors**: 309
+- **Stars**: 7,934 · **Forks**: 1,093 · **Open issues**: 2,307 · **Contributors**: 309
 
 ## Totals (cumulative)
 
-- **Releases**: 220 · **Merged PRs**: 4305 · **Open PRs**: 63 · **Closed issues**: 2181 · **Open issues**: 125 · **Commits**: 4336
+- **Releases**: 220 · **Merged PRs**: 4320 · **Open PRs**: 60 · **Closed issues**: 2182 · **Open issues**: 125 · **Commits**: 4341
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 7 | 177 | 36 | 23 | 58 | 102 |
-| last60d | 2026-10-06 | 8 | 250 | 40 | 38 | 62 | 158 |
-| 90d | 2026-09-06 | 8 | 287 | 40 | 57 | 65 | 191 |
-| last180d | 2026-06-08 | 14 | 357 | 54 | 92 | 71 | 242 |
-| 360d | 2025-12-10 | 19 | 422 | 62 | 131 | 83 | 297 |
-| last720d | 2024-12-15 | 26 | 545 | 63 | 209 | 103 | 420 |
+| 30d | 2026-11-06 | 7 | 187 | 33 | 24 | 58 | 89 |
+| last60d | 2026-10-07 | 8 | 262 | 37 | 38 | 61 | 146 |
+| 90d | 2026-09-07 | 8 | 301 | 37 | 54 | 64 | 187 |
+| last180d | 2026-06-09 | 14 | 372 | 51 | 93 | 71 | 245 |
+| 360d | 2025-12-11 | 19 | 436 | 59 | 132 | 83 | 301 |
+| last720d | 2024-12-16 | 26 | 560 | 60 | 210 | 103 | 425 |
 
 ## Release assets
 
@@ -111,15 +111,6 @@ Lowest-scoring checks:
 | [vela.exe-1.11.2-windows-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela.exe-1.11.2-windows-amd64.spdx.sbom.json) | 426.4 KiB | `native/win/x64` |
 | [vela.exe-1.11.2-windows-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela.exe-1.11.2-windows-arm64.spdx.sbom.json) | 426.4 KiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/kubevela). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.11.2` | ✅ latest |
-| Nix unstable | `1.11.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kubevela lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubevela` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -129,4 +120,4 @@ Install metadata for kubevela lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:59:57Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:47:05Z._

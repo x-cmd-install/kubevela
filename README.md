@@ -14,11 +14,11 @@ x install kubevela
 
 ## Code insight
 
-Total: **540,722** lines of code across **3653** files in the top 5 languages.
+Total: **543,073** lines of code across **3670** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 425,867 | 77,517 | 51,187 | 2160 |
+| Go | 428,218 | 78,131 | 51,466 | 2177 |
 | Yaml | 101,377 | 1,804 | 1,248 | 1302 |
 | Json | 8,561 | 0 | 1 | 146 |
 | Sh | 2,536 | 502 | 329 | 36 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,933 · **Forks**: 1,095 · **Open issues**: 2,309 · **Contributors**: 309
+- **Stars**: 7,934 · **Forks**: 1,096 · **Open issues**: 2,313 · **Contributors**: 309
 
 ## Totals (cumulative)
 
-- **Releases**: 220 · **Merged PRs**: 4333 · **Open PRs**: 69 · **Closed issues**: 2184 · **Open issues**: 125 · **Commits**: 4350
+- **Releases**: 220 · **Merged PRs**: 4347 · **Open PRs**: 65 · **Closed issues**: 2185 · **Open issues**: 128 · **Commits**: 4353
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 6 | 191 | 43 | 23 | 58 | 98 |
-| last60d | 2026-10-09 | 8 | 267 | 46 | 38 | 61 | 155 |
-| 90d | 2026-09-09 | 8 | 310 | 46 | 55 | 64 | 196 |
-| last180d | 2026-06-11 | 14 | 384 | 60 | 95 | 71 | 254 |
-| 360d | 2025-12-13 | 19 | 449 | 68 | 134 | 83 | 310 |
-| last720d | 2024-12-18 | 26 | 573 | 69 | 212 | 103 | 434 |
+| 30d | 2026-11-09 | 6 | 203 | 39 | 24 | 61 | 101 |
+| last60d | 2026-10-10 | 8 | 281 | 42 | 39 | 64 | 158 |
+| 90d | 2026-09-10 | 8 | 324 | 42 | 56 | 67 | 199 |
+| last180d | 2026-06-12 | 14 | 398 | 56 | 96 | 74 | 257 |
+| 360d | 2025-12-14 | 19 | 463 | 64 | 135 | 86 | 313 |
+| last720d | 2024-12-19 | 26 | 587 | 65 | 213 | 106 | 437 |
 
 ## Release assets
 
@@ -129,4 +129,4 @@ Install metadata for kubevela lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:05:03Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:47:21Z._

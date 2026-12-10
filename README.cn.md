@@ -47,22 +47,22 @@ x install kubevela
 
 ## 流行度
 
-- **Star**: 7,934 · **Fork**: 1,096 · **开放 issue**: 2,313 · **贡献者**: 309
+- **Star**: 7,935 · **Fork**: 1,096 · **开放 issue**: 2,317 · **贡献者**: 309
 
 ## 累计统计
 
-- **发布数**: 220 · **已合并 PR**: 4347 · **开放 PR**: 65 · **已关闭 issue**: 2185 · **开放 issue**: 128 · **提交数**: 4353
+- **发布数**: 220 · **已合并 PR**: 4347 · **开放 PR**: 82 · **已关闭 issue**: 2185 · **开放 issue**: 132 · **提交数**: 4353
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 6 | 203 | 39 | 24 | 61 | 101 |
-| last60d | 2026-10-10 | 8 | 281 | 42 | 39 | 64 | 158 |
-| 90d | 2026-09-10 | 8 | 324 | 42 | 56 | 67 | 199 |
-| last180d | 2026-06-12 | 14 | 398 | 56 | 96 | 74 | 257 |
-| 360d | 2025-12-14 | 19 | 463 | 64 | 135 | 86 | 313 |
-| last720d | 2024-12-19 | 26 | 587 | 65 | 213 | 106 | 437 |
+| 30d | 2026-11-10 | 6 | 202 | 56 | 24 | 64 | 101 |
+| last60d | 2026-10-11 | 8 | 279 | 59 | 39 | 68 | 158 |
+| 90d | 2026-09-11 | 8 | 323 | 59 | 56 | 71 | 199 |
+| last180d | 2026-06-13 | 14 | 398 | 73 | 96 | 78 | 257 |
+| 360d | 2025-12-15 | 19 | 462 | 81 | 134 | 90 | 313 |
+| last720d | 2024-12-20 | 26 | 587 | 82 | 213 | 110 | 437 |
 
 ## Release 资产
 
@@ -111,15 +111,6 @@ x install kubevela
 | [vela.exe-1.11.2-windows-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela.exe-1.11.2-windows-amd64.spdx.sbom.json) | 426.4 KiB | `native/win/x64` |
 | [vela.exe-1.11.2-windows-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela.exe-1.11.2-windows-arm64.spdx.sbom.json) | 426.4 KiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kubevela) 上共有 **10** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.11.2` | ✅ latest |
-| Nix unstable | `1.11.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 kubevela 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kubevela` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -129,4 +120,4 @@ kubevela 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:47:22Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:50:18Z._

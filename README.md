@@ -14,19 +14,19 @@ x install kubevela
 
 ## Code insight
 
-Total: **598,497** lines of code across **4037** files in the top 5 languages.
+Total: **603,632** lines of code across **4118** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 479,942 | 90,885 | 57,187 | 2459 |
 | Yaml | 101,959 | 1,935 | 1,262 | 1312 |
-| Json | 10,966 | 0 | 1 | 221 |
-| Sh | 3,131 | 609 | 349 | 36 |
+| Json | 15,470 | 0 | 1 | 302 |
+| Sh | 3,762 | 732 | 366 | 36 |
 | Mustache | 1,177 | 4 | 202 | 9 |
 
 ## OpenSSF Scorecard
 
-Overall score: **9.1 / 10**
+Overall score: **9.2 / 10**
 
 Lowest-scoring checks:
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.12.0-alpha.4` (2026-12-04)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 42
 
 ## Popularity
 
-- **Stars**: 7,938 · **Forks**: 1,098 · **Open issues**: 2,330 · **Contributors**: 312
+- **Stars**: 7,938 · **Forks**: 1,099 · **Open issues**: 2,331 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 220 · **Merged PRs**: 4435 · **Open PRs**: 53 · **Closed issues**: 2194 · **Open issues**: 136 · **Commits**: 4391
+- **Releases**: 220 · **Merged PRs**: 4442 · **Open PRs**: 53 · **Closed issues**: 2194 · **Open issues**: 137 · **Commits**: 4393
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 6 | 287 | 28 | 32 | 66 | 115 |
-| last60d | 2026-10-14 | 8 | 357 | 31 | 46 | 72 | 173 |
-| 90d | 2026-09-14 | 8 | 410 | 31 | 65 | 75 | 233 |
-| last180d | 2026-06-16 | 14 | 486 | 44 | 105 | 82 | 295 |
-| 360d | 2025-12-18 | 19 | 550 | 52 | 141 | 94 | 351 |
-| last720d | 2024-12-23 | 26 | 675 | 53 | 222 | 114 | 475 |
+| 30d | 2026-11-14 | 6 | 293 | 28 | 32 | 67 | 117 |
+| last60d | 2026-10-15 | 8 | 359 | 31 | 46 | 73 | 175 |
+| 90d | 2026-09-15 | 8 | 417 | 31 | 65 | 76 | 235 |
+| last180d | 2026-06-17 | 14 | 493 | 44 | 105 | 83 | 297 |
+| 360d | 2025-12-19 | 19 | 557 | 52 | 140 | 95 | 353 |
+| last720d | 2024-12-24 | 26 | 682 | 53 | 222 | 115 | 477 |
 
 ## Release assets
 
@@ -119,4 +119,4 @@ Install metadata for kubevela lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:18:46Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:36:00Z._

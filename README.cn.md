@@ -14,14 +14,14 @@ x install kubevela
 
 ## 代码洞察
 
-合计: **603,632** 行代码（覆盖前 5 种语言、共 **4118** 个文件）。
+合计: **603,856** 行代码（覆盖前 5 种语言、共 **4122** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Go | 479,942 | 90,885 | 57,187 | 2459 |
 | Yaml | 101,959 | 1,935 | 1,262 | 1312 |
-| Json | 15,470 | 0 | 1 | 302 |
-| Sh | 3,762 | 732 | 366 | 36 |
+| Json | 15,682 | 0 | 1 | 306 |
+| Sh | 3,774 | 734 | 366 | 36 |
 | Mustache | 1,177 | 4 | 202 | 9 |
 
 ## OpenSSF Scorecard 评分
@@ -40,75 +40,73 @@ x install kubevela
 
 ## 发布
 
-- **最新版本**: `v1.12.0-alpha.4` (2026-12-04)
+- **最新版本**: `v1.12.0` (2026-12-14)
 - **最近提交**: 2026-12-14
-- **Release 含资产**: 42 个
+- **Release 含资产**: 40 个
 
 ## 流行度
 
-- **Star**: 7,938 · **Fork**: 1,099 · **开放 issue**: 2,331 · **贡献者**: 312
+- **Star**: 7,937 · **Fork**: 1,099 · **开放 issue**: 2,338 · **贡献者**: 312
 
 ## 累计统计
 
-- **发布数**: 220 · **已合并 PR**: 4442 · **开放 PR**: 53 · **已关闭 issue**: 2194 · **开放 issue**: 137 · **提交数**: 4393
+- **发布数**: 221 · **已合并 PR**: 4447 · **开放 PR**: 55 · **已关闭 issue**: 2194 · **开放 issue**: 144 · **提交数**: 4395
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 6 | 293 | 28 | 32 | 67 | 117 |
-| last60d | 2026-10-15 | 8 | 359 | 31 | 46 | 73 | 175 |
-| 90d | 2026-09-15 | 8 | 417 | 31 | 65 | 76 | 235 |
-| last180d | 2026-06-17 | 14 | 493 | 44 | 105 | 83 | 297 |
-| 360d | 2025-12-19 | 19 | 557 | 52 | 140 | 95 | 353 |
-| last720d | 2024-12-24 | 26 | 682 | 53 | 222 | 115 | 477 |
+| 30d | 2026-11-15 | 7 | 294 | 31 | 31 | 74 | 119 |
+| last60d | 2026-10-16 | 9 | 354 | 34 | 45 | 80 | 177 |
+| 90d | 2026-09-16 | 9 | 419 | 34 | 63 | 83 | 237 |
+| last180d | 2026-06-18 | 15 | 496 | 46 | 105 | 90 | 299 |
+| 360d | 2025-12-20 | 20 | 562 | 54 | 140 | 102 | 355 |
+| last720d | 2024-12-25 | 27 | 687 | 55 | 222 | 122 | 479 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [kubectl-vela-1.11.2-darwin-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-1.11.2-darwin-amd64.spdx.sbom.json) | 426.5 KiB | `native/darwin/x64` |
-| [kubectl-vela-1.11.2-darwin-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-1.11.2-darwin-arm64.spdx.sbom.json) | 426.5 KiB | `native/darwin/arm64` |
-| [kubectl-vela-1.11.2-linux-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-1.11.2-linux-amd64.spdx.sbom.json) | 426.5 KiB | `native/linux/x64` |
-| [kubectl-vela-1.11.2-linux-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-1.11.2-linux-arm64.spdx.sbom.json) | 426.5 KiB | `native/linux/arm64` |
-| [kubectl-vela-v1.11.2-darwin-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-darwin-amd64.tar.gz) | 33.1 MiB | `native/darwin/x64` |
-| [kubectl-vela-v1.11.2-darwin-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-darwin-amd64.zip) | 33.1 MiB | `native/darwin/x64` |
-| [kubectl-vela-v1.11.2-darwin-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-darwin-arm64.tar.gz) | 31.3 MiB | `native/darwin/arm64` |
-| [kubectl-vela-v1.11.2-darwin-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-darwin-arm64.zip) | 31.3 MiB | `native/darwin/arm64` |
-| [kubectl-vela-v1.11.2-linux-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-linux-amd64.tar.gz) | 32.5 MiB | `native/linux/x64` |
-| [kubectl-vela-v1.11.2-linux-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-linux-amd64.zip) | 32.5 MiB | `native/linux/x64` |
-| [kubectl-vela-v1.11.2-linux-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-linux-arm64.tar.gz) | 29.8 MiB | `native/linux/arm64` |
-| [kubectl-vela-v1.11.2-linux-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-linux-arm64.zip) | 29.8 MiB | `native/linux/arm64` |
-| [kubectl-vela-v1.11.2-windows-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-windows-amd64.tar.gz) | 33.3 MiB | `native/win/x64` |
-| [kubectl-vela-v1.11.2-windows-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-windows-amd64.zip) | 33.3 MiB | `native/win/x64` |
-| [kubectl-vela-v1.11.2-windows-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-windows-arm64.tar.gz) | 30.0 MiB | `native/win/arm64` |
-| [kubectl-vela-v1.11.2-windows-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela-v1.11.2-windows-arm64.zip) | 30.0 MiB | `native/win/arm64` |
-| [kubectl-vela.exe-1.11.2-windows-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela.exe-1.11.2-windows-amd64.spdx.sbom.json) | 433.1 KiB | `native/win/x64` |
-| [kubectl-vela.exe-1.11.2-windows-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/kubectl-vela.exe-1.11.2-windows-arm64.spdx.sbom.json) | 433.1 KiB | `native/win/arm64` |
-| [multiple.intoto.jsonl](https://github.com/kubevela/kubevela/releases/download/v1.11.2/multiple.intoto.jsonl) | 32.2 KiB | `other` |
-| [sbom-vela-cli.spdx.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/sbom-vela-cli.spdx.json) | 683.8 KiB | `other` |
-| [sbom-vela-core.spdx.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/sbom-vela-core.spdx.json) | 657.0 KiB | `other` |
-| [sha256sums.txt](https://github.com/kubevela/kubevela/releases/download/v1.11.2/sha256sums.txt) | 3.7 KiB | `other` |
-| [sha256sums.txt-keyless.pem](https://github.com/kubevela/kubevela/releases/download/v1.11.2/sha256sums.txt-keyless.pem) | 3.2 KiB | `other` |
-| [sha256sums.txt-keyless.sig](https://github.com/kubevela/kubevela/releases/download/v1.11.2/sha256sums.txt-keyless.sig) | 96 B | `other` |
-| [vela-1.11.2-darwin-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-1.11.2-darwin-amd64.spdx.sbom.json) | 419.8 KiB | `native/darwin/x64` |
-| [vela-1.11.2-darwin-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-1.11.2-darwin-arm64.spdx.sbom.json) | 419.8 KiB | `native/darwin/arm64` |
-| [vela-1.11.2-linux-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-1.11.2-linux-amd64.spdx.sbom.json) | 419.8 KiB | `native/linux/x64` |
-| [vela-1.11.2-linux-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-1.11.2-linux-arm64.spdx.sbom.json) | 419.8 KiB | `native/linux/arm64` |
-| [vela-v1.11.2-darwin-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-darwin-amd64.tar.gz) | 33.2 MiB | `native/darwin/x64` |
-| [vela-v1.11.2-darwin-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-darwin-amd64.zip) | 33.1 MiB | `native/darwin/x64` |
-| [vela-v1.11.2-darwin-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-darwin-arm64.tar.gz) | 31.3 MiB | `native/darwin/arm64` |
-| [vela-v1.11.2-darwin-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-darwin-arm64.zip) | 31.3 MiB | `native/darwin/arm64` |
-| [vela-v1.11.2-linux-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-linux-amd64.tar.gz) | 32.5 MiB | `native/linux/x64` |
-| [vela-v1.11.2-linux-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-linux-amd64.zip) | 32.5 MiB | `native/linux/x64` |
-| [vela-v1.11.2-linux-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-linux-arm64.tar.gz) | 29.8 MiB | `native/linux/arm64` |
-| [vela-v1.11.2-linux-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-linux-arm64.zip) | 29.8 MiB | `native/linux/arm64` |
-| [vela-v1.11.2-windows-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-windows-amd64.tar.gz) | 33.3 MiB | `native/win/x64` |
-| [vela-v1.11.2-windows-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-windows-amd64.zip) | 33.3 MiB | `native/win/x64` |
-| [vela-v1.11.2-windows-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-windows-arm64.tar.gz) | 30.0 MiB | `native/win/arm64` |
-| [vela-v1.11.2-windows-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela-v1.11.2-windows-arm64.zip) | 30.0 MiB | `native/win/arm64` |
-| [vela.exe-1.11.2-windows-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela.exe-1.11.2-windows-amd64.spdx.sbom.json) | 426.4 KiB | `native/win/x64` |
-| [vela.exe-1.11.2-windows-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.11.2/vela.exe-1.11.2-windows-arm64.spdx.sbom.json) | 426.4 KiB | `native/win/arm64` |
+| [kubectl-vela-1.12.0-darwin-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-1.12.0-darwin-amd64.spdx.sbom.json) | 430.6 KiB | `native/darwin/x64` |
+| [kubectl-vela-1.12.0-darwin-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-1.12.0-darwin-arm64.spdx.sbom.json) | 430.6 KiB | `native/darwin/arm64` |
+| [kubectl-vela-1.12.0-linux-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-1.12.0-linux-amd64.spdx.sbom.json) | 430.6 KiB | `native/linux/x64` |
+| [kubectl-vela-1.12.0-linux-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-1.12.0-linux-arm64.spdx.sbom.json) | 430.6 KiB | `native/linux/arm64` |
+| [kubectl-vela-v1.12.0-darwin-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-darwin-amd64.tar.gz) | 38.8 MiB | `native/darwin/x64` |
+| [kubectl-vela-v1.12.0-darwin-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-darwin-amd64.zip) | 38.8 MiB | `native/darwin/x64` |
+| [kubectl-vela-v1.12.0-darwin-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-darwin-arm64.tar.gz) | 35.8 MiB | `native/darwin/arm64` |
+| [kubectl-vela-v1.12.0-darwin-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-darwin-arm64.zip) | 35.8 MiB | `native/darwin/arm64` |
+| [kubectl-vela-v1.12.0-linux-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-linux-amd64.tar.gz) | 38.0 MiB | `native/linux/x64` |
+| [kubectl-vela-v1.12.0-linux-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-linux-amd64.zip) | 38.0 MiB | `native/linux/x64` |
+| [kubectl-vela-v1.12.0-linux-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-linux-arm64.tar.gz) | 34.1 MiB | `native/linux/arm64` |
+| [kubectl-vela-v1.12.0-linux-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-linux-arm64.zip) | 34.1 MiB | `native/linux/arm64` |
+| [kubectl-vela-v1.12.0-windows-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-windows-amd64.tar.gz) | 38.9 MiB | `native/win/x64` |
+| [kubectl-vela-v1.12.0-windows-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-windows-amd64.zip) | 38.9 MiB | `native/win/x64` |
+| [kubectl-vela-v1.12.0-windows-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-windows-arm64.tar.gz) | 34.3 MiB | `native/win/arm64` |
+| [kubectl-vela-v1.12.0-windows-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-windows-arm64.zip) | 34.3 MiB | `native/win/arm64` |
+| [kubectl-vela.exe-1.12.0-windows-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela.exe-1.12.0-windows-amd64.spdx.sbom.json) | 437.2 KiB | `native/win/x64` |
+| [kubectl-vela.exe-1.12.0-windows-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela.exe-1.12.0-windows-arm64.spdx.sbom.json) | 437.2 KiB | `native/win/arm64` |
+| [multiple.intoto.jsonl](https://github.com/kubevela/kubevela/releases/download/v1.12.0/multiple.intoto.jsonl) | 31.0 KiB | `other` |
+| [sha256sums.txt](https://github.com/kubevela/kubevela/releases/download/v1.12.0/sha256sums.txt) | 3.7 KiB | `other` |
+| [sha256sums.txt-keyless.pem](https://github.com/kubevela/kubevela/releases/download/v1.12.0/sha256sums.txt-keyless.pem) | 3.2 KiB | `other` |
+| [sha256sums.txt-keyless.sig](https://github.com/kubevela/kubevela/releases/download/v1.12.0/sha256sums.txt-keyless.sig) | 96 B | `other` |
+| [vela-1.12.0-darwin-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-1.12.0-darwin-amd64.spdx.sbom.json) | 425.3 KiB | `native/darwin/x64` |
+| [vela-1.12.0-darwin-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-1.12.0-darwin-arm64.spdx.sbom.json) | 425.3 KiB | `native/darwin/arm64` |
+| [vela-1.12.0-linux-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-1.12.0-linux-amd64.spdx.sbom.json) | 425.3 KiB | `native/linux/x64` |
+| [vela-1.12.0-linux-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-1.12.0-linux-arm64.spdx.sbom.json) | 425.3 KiB | `native/linux/arm64` |
+| [vela-v1.12.0-darwin-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-darwin-amd64.tar.gz) | 38.8 MiB | `native/darwin/x64` |
+| [vela-v1.12.0-darwin-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-darwin-amd64.zip) | 38.8 MiB | `native/darwin/x64` |
+| [vela-v1.12.0-darwin-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-darwin-arm64.tar.gz) | 35.8 MiB | `native/darwin/arm64` |
+| [vela-v1.12.0-darwin-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-darwin-arm64.zip) | 35.8 MiB | `native/darwin/arm64` |
+| [vela-v1.12.0-linux-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-linux-amd64.tar.gz) | 38.0 MiB | `native/linux/x64` |
+| [vela-v1.12.0-linux-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-linux-amd64.zip) | 38.0 MiB | `native/linux/x64` |
+| [vela-v1.12.0-linux-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-linux-arm64.tar.gz) | 34.1 MiB | `native/linux/arm64` |
+| [vela-v1.12.0-linux-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-linux-arm64.zip) | 34.1 MiB | `native/linux/arm64` |
+| [vela-v1.12.0-windows-amd64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-windows-amd64.tar.gz) | 38.9 MiB | `native/win/x64` |
+| [vela-v1.12.0-windows-amd64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-windows-amd64.zip) | 38.9 MiB | `native/win/x64` |
+| [vela-v1.12.0-windows-arm64.tar.gz](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-windows-arm64.tar.gz) | 34.3 MiB | `native/win/arm64` |
+| [vela-v1.12.0-windows-arm64.zip](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-windows-arm64.zip) | 34.3 MiB | `native/win/arm64` |
+| [vela.exe-1.12.0-windows-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela.exe-1.12.0-windows-amd64.spdx.sbom.json) | 432.0 KiB | `native/win/x64` |
+| [vela.exe-1.12.0-windows-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela.exe-1.12.0-windows-arm64.spdx.sbom.json) | 432.0 KiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -119,4 +117,4 @@ kubevela 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:36:02Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:51:08Z._

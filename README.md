@@ -26,7 +26,7 @@ Total: **603,856** lines of code across **4122** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **9.2 / 10**
+Overall score: **9.1 / 10**
 
 Lowest-scoring checks:
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.12.0` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-16
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 7,937 · **Forks**: 1,099 · **Open issues**: 2,338 · **Contributors**: 312
+- **Stars**: 7,937 · **Forks**: 1,100 · **Open issues**: 2,339 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 221 · **Merged PRs**: 4447 · **Open PRs**: 55 · **Closed issues**: 2194 · **Open issues**: 144 · **Commits**: 4395
+- **Releases**: 221 · **Merged PRs**: 4448 · **Open PRs**: 55 · **Closed issues**: 2195 · **Open issues**: 144 · **Commits**: 4396
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 7 | 294 | 31 | 31 | 74 | 119 |
-| last60d | 2026-10-16 | 9 | 354 | 34 | 45 | 80 | 177 |
-| 90d | 2026-09-16 | 9 | 419 | 34 | 63 | 83 | 237 |
-| last180d | 2026-06-18 | 15 | 496 | 46 | 105 | 90 | 299 |
-| 360d | 2025-12-20 | 20 | 562 | 54 | 140 | 102 | 355 |
-| last720d | 2024-12-25 | 27 | 687 | 55 | 222 | 122 | 479 |
+| 30d | 2026-11-16 | 7 | 277 | 31 | 32 | 74 | 120 |
+| last60d | 2026-10-17 | 9 | 355 | 34 | 46 | 79 | 178 |
+| 90d | 2026-09-17 | 9 | 419 | 34 | 64 | 83 | 238 |
+| last180d | 2026-06-19 | 15 | 496 | 46 | 106 | 90 | 300 |
+| 360d | 2025-12-21 | 20 | 563 | 54 | 141 | 102 | 356 |
+| last720d | 2024-12-26 | 27 | 687 | 55 | 223 | 122 | 480 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for kubevela lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:51:07Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:35:57Z._

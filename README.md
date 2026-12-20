@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,943 · **Forks**: 1,102 · **Open issues**: 2,359 · **Contributors**: 312
+- **Stars**: 7,943 · **Forks**: 1,102 · **Open issues**: 2,360 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 221 · **Merged PRs**: 4451 · **Open PRs**: 59 · **Closed issues**: 2197 · **Open issues**: 162 · **Commits**: 4398
+- **Releases**: 221 · **Merged PRs**: 4451 · **Open PRs**: 59 · **Closed issues**: 2197 · **Open issues**: 163 · **Commits**: 4398
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 7 | 252 | 34 | 32 | 88 | 122 |
-| last60d | 2026-10-20 | 9 | 353 | 38 | 44 | 96 | 180 |
-| 90d | 2026-09-20 | 9 | 421 | 38 | 65 | 101 | 240 |
-| last180d | 2026-06-22 | 15 | 499 | 50 | 108 | 108 | 302 |
-| 360d | 2025-12-24 | 20 | 566 | 58 | 143 | 120 | 358 |
-| last720d | 2024-12-29 | 27 | 690 | 59 | 225 | 140 | 482 |
+| 30d | 2026-11-20 | 7 | 226 | 34 | 30 | 82 | 122 |
+| last60d | 2026-10-21 | 8 | 353 | 37 | 44 | 97 | 180 |
+| 90d | 2026-09-21 | 9 | 419 | 38 | 65 | 102 | 240 |
+| last180d | 2026-06-23 | 15 | 499 | 50 | 108 | 109 | 302 |
+| 360d | 2025-12-25 | 20 | 566 | 58 | 143 | 121 | 358 |
+| last720d | 2024-12-30 | 27 | 690 | 59 | 225 | 141 | 482 |
 
 ## Release assets
 
@@ -108,6 +108,15 @@ Lowest-scoring checks:
 | [vela.exe-1.12.0-windows-amd64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela.exe-1.12.0-windows-amd64.spdx.sbom.json) | 432.0 KiB | `native/win/x64` |
 | [vela.exe-1.12.0-windows-arm64.spdx.sbom.json](https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela.exe-1.12.0-windows-arm64.spdx.sbom.json) | 432.0 KiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/kubevela). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.12.0` | ✅ latest |
+| Nix unstable | `1.11.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for kubevela lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubevela` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +126,4 @@ Install metadata for kubevela lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:24:53Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:14:35Z._

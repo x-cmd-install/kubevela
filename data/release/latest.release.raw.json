@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 440919,
       "digest": "sha256:f6cd039d7484f91cfc33b40703d80f693b25b75e23028c417b660ff8e6a34c8b",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-14T16:21:59Z",
       "updated_at": "2026-12-14T16:22:00Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-1.12.0-darwin-amd64.spdx.sbom.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 440919,
       "digest": "sha256:d2ca968108ca60aa6244ca314e9be9b483888c94cd23ecbf11725398f82359cc",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-14T16:22:00Z",
       "updated_at": "2026-12-14T16:22:00Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-1.12.0-darwin-arm64.spdx.sbom.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 440919,
       "digest": "sha256:96bd929f2a8b383f30798cffb4dfd60b61be5bc960e6f782e1995503f1eaf133",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-14T16:21:59Z",
       "updated_at": "2026-12-14T16:21:59Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-1.12.0-linux-amd64.spdx.sbom.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 440919,
       "digest": "sha256:32c10f48e87bd2a814fed0475c86943bbbaf76803a36486545e5b2ea8ac286e9",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-14T16:21:59Z",
       "updated_at": "2026-12-14T16:21:59Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-1.12.0-linux-arm64.spdx.sbom.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 39810713,
       "digest": "sha256:25360abd2a8763dc3e2721236446f75c07d32b69991997433a87ae638c6fffee",
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2026-12-14T16:21:50Z",
       "updated_at": "2026-12-14T16:21:53Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-linux-amd64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 39810927,
       "digest": "sha256:f9cf5d36e39596e4dae01995070f351724dd083c3f31746a80530151d00eae37",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-14T16:21:56Z",
       "updated_at": "2026-12-14T16:21:58Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-linux-amd64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 35738688,
       "digest": "sha256:0c4e97b8b087744a4da955239128296f0023274bdafc6d332347f8f2c7484028",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-14T16:21:49Z",
       "updated_at": "2026-12-14T16:21:51Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela-v1.12.0-linux-arm64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 447730,
       "digest": "sha256:7d6bfb839075b5bed9b4a95f86daaa09253e285ce04a941153e704aad009ff5c",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-14T16:21:59Z",
       "updated_at": "2026-12-14T16:21:59Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela.exe-1.12.0-windows-amd64.spdx.sbom.json"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 447730,
       "digest": "sha256:5a136e2e80a52adaae90999612d3a563481c1d8b7781e465c197c7c1146caf3e",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-14T16:21:59Z",
       "updated_at": "2026-12-14T16:22:00Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/kubectl-vela.exe-1.12.0-windows-arm64.spdx.sbom.json"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 3772,
       "digest": "sha256:1f6b18456f57deb4e0f8befd395e918763676ba7946ad14d73650df133bf0e12",
-      "download_count": 73,
+      "download_count": 86,
       "created_at": "2026-12-14T16:22:00Z",
       "updated_at": "2026-12-14T16:22:01Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/sha256sums.txt"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 37510831,
       "digest": "sha256:26b20f9a4fbc7bd387b82d9f2a00ae152b115fbdb656a71bd2dee90d64b4a3fe",
-      "download_count": 36,
+      "download_count": 44,
       "created_at": "2026-12-14T16:21:41Z",
       "updated_at": "2026-12-14T16:21:43Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-darwin-arm64.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 39806736,
       "digest": "sha256:3a8d1d07a865039efe01e9aee0a282bcdbb91e35299d7e3434459da1bd51ef54",
-      "download_count": 3678,
+      "download_count": 4153,
       "created_at": "2026-12-14T16:21:44Z",
       "updated_at": "2026-12-14T16:21:46Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-linux-amd64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 35740602,
       "digest": "sha256:6bdcd1b25fa8d9e5b779e6fcc513a50bba4d2573c77ae0328fff1dfa634bcff7",
-      "download_count": 39,
+      "download_count": 41,
       "created_at": "2026-12-14T16:21:44Z",
       "updated_at": "2026-12-14T16:21:46Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-linux-arm64.tar.gz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 40765235,
       "digest": "sha256:419e946e8686687f223ec70df5fb42ba2e0fa079711b347907b6d796840592db",
-      "download_count": 30,
+      "download_count": 35,
       "created_at": "2026-12-14T16:21:47Z",
       "updated_at": "2026-12-14T16:21:49Z",
       "browser_download_url": "https://github.com/kubevela/kubevela/releases/download/v1.12.0/vela-v1.12.0-windows-amd64.zip"

@@ -26,7 +26,7 @@ Total: **605,086** lines of code across **4131** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **9.1 / 10**
+Overall score: **9.2 / 10**
 
 Lowest-scoring checks:
 
@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,949 · **Forks**: 1,111 · **Open issues**: 2,396 · **Contributors**: 318
+- **Stars**: 7,950 · **Forks**: 1,111 · **Open issues**: 2,396 · **Contributors**: 318
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 234 | 53 | 36 | 100 | 107 |
-| last60d | 2026-10-26 | 8 | 375 | 58 | 51 | 124 | 186 |
-| 90d | 2026-09-26 | 9 | 438 | 60 | 72 | 130 | 247 |
-| last180d | 2026-06-28 | 15 | 522 | 71 | 116 | 137 | 310 |
-| 360d | 2025-12-30 | 20 | 592 | 80 | 151 | 149 | 368 |
-| last720d | 2025-01-04 | 27 | 716 | 81 | 233 | 169 | 492 |
+| 30d | 2026-11-26 | 3 | 214 | 50 | 31 | 96 | 107 |
+| last60d | 2026-10-27 | 8 | 371 | 57 | 49 | 124 | 186 |
+| 90d | 2026-09-27 | 9 | 435 | 60 | 72 | 130 | 247 |
+| last180d | 2026-06-29 | 14 | 522 | 71 | 115 | 137 | 310 |
+| 360d | 2025-12-31 | 20 | 592 | 80 | 151 | 149 | 368 |
+| last720d | 2025-01-05 | 27 | 715 | 81 | 233 | 169 | 492 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for kubevela lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:21:17Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:08:22Z._

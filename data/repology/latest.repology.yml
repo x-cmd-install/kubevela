@@ -1,10 +1,3 @@
-- repo: homebrew
-  srcname: kubevela
-  visiblename: kubevela
-  version: 1.12.0
-  origversion: null
-  status: newest
-  summary: Application Platform based on Kubernetes and Open Application Model
 - repo: aur
   srcname: kubevela
   binname: kubevela
@@ -17,6 +10,13 @@
     - cjc7373@aur
   licenses:
     - Apache
+- repo: homebrew
+  srcname: kubevela
+  visiblename: kubevela
+  version: 1.12.0
+  origversion: null
+  status: newest
+  summary: Application Platform based on Kubernetes and Open Application Model
 - repo: homebrew
   srcname: kubevela
   visiblename: kubevela
@@ -101,3 +101,15 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: kubevela
+  binname: kubevela
+  visiblename: kubevela
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: outdated
+  summary: The Modern Application Platform. (CLI)
+  maintainers:
+    - cjc7373@aur
+  licenses:
+    - Apache

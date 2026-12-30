@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,951 · **Forks**: 1,114 · **Open issues**: 2,404 · **Contributors**: 318
+- **Stars**: 7,950 · **Forks**: 1,114 · **Open issues**: 2,404 · **Contributors**: 318
 
 ## Totals (cumulative)
 
-- **Releases**: 221 · **Merged PRs**: 4482 · **Open PRs**: 83 · **Closed issues**: 2208 · **Open issues**: 196 · **Commits**: 4412
+- **Releases**: 221 · **Merged PRs**: 4482 · **Open PRs**: 86 · **Closed issues**: 2208 · **Open issues**: 196 · **Commits**: 4412
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 203 | 48 | 29 | 88 | 79 |
-| last60d | 2026-10-30 | 8 | 371 | 59 | 52 | 129 | 182 |
-| 90d | 2026-09-30 | 9 | 430 | 62 | 66 | 133 | 246 |
-| last180d | 2026-07-02 | 12 | 521 | 72 | 118 | 142 | 311 |
-| 360d | 2026-01-03 | 20 | 596 | 82 | 153 | 154 | 369 |
-| last720d | 2025-01-08 | 27 | 719 | 83 | 236 | 174 | 494 |
+| 30d | 2026-11-30 | 2 | 201 | 51 | 29 | 87 | 79 |
+| last60d | 2026-10-31 | 8 | 369 | 62 | 52 | 129 | 182 |
+| 90d | 2026-10-01 | 9 | 430 | 65 | 66 | 133 | 246 |
+| last180d | 2026-07-03 | 12 | 518 | 75 | 117 | 142 | 311 |
+| 360d | 2026-01-04 | 20 | 596 | 85 | 153 | 154 | 369 |
+| last720d | 2025-01-09 | 27 | 719 | 86 | 236 | 174 | 494 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for kubevela lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:21:23Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:45:00Z._
